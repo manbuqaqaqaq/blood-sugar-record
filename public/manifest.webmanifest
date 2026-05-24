@@ -1,0 +1,17 @@
+{
+  "name": "血糖记录助手",
+  "short_name": "血糖记录",
+  "description": "记录血糖、饮食、药物、运动和突发事件，生成医生可读报告。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8f7",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/icons/app-icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
